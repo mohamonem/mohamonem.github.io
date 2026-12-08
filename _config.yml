@@ -118,7 +118,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # no blog posts are published
   path                   : # blank (default) uses feed.xml
 
 
@@ -141,9 +141,12 @@ og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : "Mohamed Abdelmonem"
+  links:
+    - "https://www.linkedin.com/in/mohamonem/"
+    - "https://github.com/mohamonem"
+    - "https://orcid.org/0009-0000-0706-9252"
 
 
 # Analytics
